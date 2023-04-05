@@ -22,8 +22,7 @@ Ook heb ik een breakdown-schets gemaakt waarin ik je de juiste HTML formulier-el
 <details>
 <summary><b>Breakdown-Schets<b></summary>
 
-![presentatie-schetsen](https://user-images.githubusercontent.com/112861375/230215458-c87d7197-b0dc-468b-bdef-5420186d227a.png)
-
+![breakdown-stekje-aanmelden](https://user-images.githubusercontent.com/112861375/230211665-fd045c41-b81e-437c-bd9e-f350c45e39b7.png)
 
 </details>
 
@@ -33,7 +32,7 @@ In de code/design review heb ik deze schetsen gepresenteerd
 <details>
 <summary><b>Presentatie<b></summary>
 
-![breakdown-stekje-aanmelden](https://user-images.githubusercontent.com/112861375/230211665-fd045c41-b81e-437c-bd9e-f350c45e39b7.png)
+![presentatie-schetsen](https://user-images.githubusercontent.com/112861375/230215458-c87d7197-b0dc-468b-bdef-5420186d227a.png)
 
 </details>
 
