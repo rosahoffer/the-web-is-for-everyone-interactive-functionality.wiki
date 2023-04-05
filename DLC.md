@@ -27,7 +27,7 @@ Ook heb ik een breakdown-schets gemaakt waarin ik je de juiste HTML formulier-el
 </details>
 
 
-In de code/design review heb ik deze schetsen gepresenteerd
+In de code/design review heb ik deze schetsen gepresenteerd.
 
 <details>
 <summary><b>Presentatie<b></summary>
