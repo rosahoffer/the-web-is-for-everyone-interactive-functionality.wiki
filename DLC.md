@@ -98,3 +98,9 @@ Bij de Iphone 5s viel het mij erg mee! De content liet hij soms half zien, maar 
 ![iphone5-test-1](https://user-images.githubusercontent.com/112861375/230206815-97d724fa-d7de-4b8f-9e03-8b11085280d5.png)
 ![iphone5-test-2](https://user-images.githubusercontent.com/112861375/230206822-6d8cf736-6ec4-41a2-9087-d8369d23e6f6.png)
 
+| **IPod Touch (safari 6)**  | **IPhone 5s (safari 12)** |
+| ------------- | ------------- |
+| Erg grappig om je website te zien op zou verouderde browser, je kunt hier zien dat de CSS het erg slecht doet op dit device.  | Bij de Iphone 5s viel het mij erg mee! De content liet hij soms half zien, maar de CSS deed het bijna volledig.  |
+| ![ipodtouch-test-1](https://user-images.githubusercontent.com/112861375/230206789-45ba5f58-c039-4eb1-b578-ce713dee20d9.png) 
+![ipodtouch-test-2](https://user-images.githubusercontent.com/112861375/230206799-a750d18d-34be-4a8b-91f0-1e50f0cba09e.png) | ![iphone5-test-1](https://user-images.githubusercontent.com/112861375/230206815-97d724fa-d7de-4b8f-9e03-8b11085280d5.png)
+![iphone5-test-2](https://user-images.githubusercontent.com/112861375/230206822-6d8cf736-6ec4-41a2-9087-d8369d23e6f6.png)  |
