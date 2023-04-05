@@ -9,15 +9,23 @@
 
 In de ontwerpfase ben ik begonnen met het schetsen van een wireflow om zo een goed beeld te krijgen van het proces “stekje aanmelden”. Hierbij heb ik gedacht aan verschillende states zoals; het versturen van data, een succes state en mogelijke errors states. 
 
-**Wireflow**
+<details>
+<summary><b>Wireflow<b></summary>
 
-![wireflow-stekje-aanmelden](https://user-images.githubusercontent.com/112861375/226893224-4358f852-6bab-4197-b613-84efbc9084ec.png)
+![wireflow-stekje-aanmelden](https://user-images.githubusercontent.com/112861375/230211643-6755450e-94a0-4e56-a0a7-a1672fa6df8f.png)
+
+
+</details>
 
 Ook heb ik een breakdown-schets gemaakt waarin ik je de juiste HTML formulier-elementen voor mezelf heb beschreven.
 
-**Breakdown**
+<details>
+<summary><b>Breakdown-Schets<b></summary>
 
-![breakdown-stekje-aanmelden](https://user-images.githubusercontent.com/112861375/226893241-6b62606a-b52a-4568-9230-de8215720cea.png)
+![breakdown-stekje-aanmelden](https://user-images.githubusercontent.com/112861375/230211665-fd045c41-b81e-437c-bd9e-f350c45e39b7.png)
+
+
+</details>
 
 ### Bouwen
 ***
@@ -88,7 +96,6 @@ In de klas hebben we op verschillende devices onze website getest.
 
 <summary><b>IPod Touch (safari 6)<b></summary>
 
-
 Erg grappig om je website te zien op zon verouderde browser, je kunt hier zien dat de CSS het erg slecht doet op dit device.
 
 ![ipodtouch-test-1](https://user-images.githubusercontent.com/112861375/230206789-45ba5f58-c039-4eb1-b578-ce713dee20d9.png) 
@@ -99,7 +106,6 @@ Erg grappig om je website te zien op zon verouderde browser, je kunt hier zien d
 <details>
 
 <summary><b>IPhone 5s (safari 12))<b></summary>
-
 
 Bij de Iphone 5s viel het mij erg mee! De content liet hij soms half zien, maar de CSS deed het bijna volledig.
 ![iphone5-test-1](https://user-images.githubusercontent.com/112861375/230206815-97d724fa-d7de-4b8f-9e03-8b11085280d5.png)
