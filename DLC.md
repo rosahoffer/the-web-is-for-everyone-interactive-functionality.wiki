@@ -94,7 +94,7 @@ index.post('/newStekje', async function (req, res) {
 ### Integreren
 ***
 
-Voor het integreren heb ik mijn website gecommit en gepusht naar GitHub. Vervolgens heb ik een account gemaakt op het online-platform cyclic.sh. Hier heb ik mijn repository geconnect om mijn website te publiceren. Hierna heb ik mijn website geopend in de browser en gecheckt of alles werkt. Daarna heb ik deze url geplakt in mijn repositroy op GitHub. 
+Voor het integreren heb ik mijn website gecommit en gepusht naar GitHub. Vervolgens heb ik een account gemaakt op het online-platform cyclic.sh. Hier wou ik mijn repository connecten om mijn website te publiceren. Dit ging helaas mis, omdat ik elke keer erros kreeg. Gelukkig hielp mijn klasgenoot Tessa mij hiermee. Het bleek dat ik de API vergeten was te zetten in de cyclic omgeving. Hierna heb ik mijn website geopend in de browser en gecheckt of alles werkt. Daarna heb ik deze url geplakt in mijn repositroy op GitHub. 
 
 ### Testen
 ***
